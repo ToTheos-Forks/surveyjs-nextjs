@@ -1,38 +1,41 @@
-# SurveyJS + Next.js Quickstart Template 
+# SurveyJS + Next.js Template
 
-SurveyJS is a set of JavaScript components that allow you and your users to build surveys / forms, store them in your database, and visualize survey results for data analysis. This quick start template uses [Next.js](https://nextjs.org/) and the following SurveyJS components:
+A minimal Next.js starter template with [SurveyJS Form Library](https://surveyjs.io/form-library/documentation/overview) — ready to deploy on Vercel in one click.
 
-- [SurveyJS Form Library](https://surveyjs.io/form-library/documentation/overview)
-- [Survey Creator / Form Builder](https://surveyjs.io/survey-creator/documentation/overview)
-- [SurveyJS PDF Generator](https://surveyjs.io/pdf-generator/documentation/overview)
-- [SurveyJS Dashboard](https://surveyjs.io/dashboard/documentation/overview)
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fsurveyjs%2Fsurveyjs-nextjs&demo-title=SurveyJS%20%2B%20Next.js&demo-description=A%20Next.js%20app%20with%20SurveyJS%20Form%20Library&demo-url=https%3A%2F%2Fsurveyjs-nextjs.vercel.app)
 
-## Run the application
+## Demo
+
+[Live Demo →](https://surveyjs-nextjs.vercel.app)
+
+## Quick Start
 
 ```bash
 git clone https://github.com/surveyjs/surveyjs-nextjs.git
 cd surveyjs-nextjs
-npm i
+npm install
 npm run dev
 ```
 
-Open http://localhost:3000/ in your web browser.
+Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-## Template structure
+## Project Structure
 
-This template covers most basic use cases. You can find code examples for them in the following files:
+```
+data/
+  survey_json.js        # Survey form JSON definition
+src/
+  app/
+    page.tsx            # Home page (renders the survey)
+    layout.tsx          # Root layout with header
+  components/
+    Survey.tsx          # SurveyJS form component
+    shared/Header.tsx   # Navigation header
+```
 
-- Create a standalone survey
-  - [data/survey_json.js](data/survey_json.js)
-  - [src/components/Survey.tsx](src/components/Survey.tsx)
-- Add Survey Creator to a page
-  - [src/components/SurveyCreator.tsx](src/components/SurveyCreator.tsx)
-- Export a survey to a PDF document
-  - [src/app/pdf-export/page.tsx](src/app/pdf-export/page.tsx)
-- Visualize survey results
-  - As charts
-    - [data/dashboard_data.js](data/dashboard_data.js)
-    - [src/components/Dashboard.tsx](src/components/Dashboard.tsx)
-  - As a table
-    - [data/dashboard_data.js](data/dashboard_data.js)
-    - [src/components/DashboardTabulator.tsx](src/components/DashboardTabulator.tsx)
+## Learn More
+
+- [SurveyJS Form Library Documentation](https://surveyjs.io/form-library/documentation/overview)
+- [SurveyJS Examples](https://surveyjs.io/form-library/examples/overview)
+- [Next.js Documentation](https://nextjs.org/docs)
+- [Vercel Deployment Docs](https://vercel.com/docs)
