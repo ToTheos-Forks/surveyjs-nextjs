@@ -1,4 +1,8 @@
-import SurveyComponent from "@/components/Survey";
+import dynamic from "next/dynamic";
+
+const SurveyComponent = dynamic(() => import("@/components/Survey"), {
+  ssr: false,
+});
 
 export default function Home() {
   return (

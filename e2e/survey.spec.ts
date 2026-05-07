@@ -6,19 +6,14 @@ test("survey form renders on the home page", async ({ page }) => {
   await expect(survey).toBeVisible();
 });
 
-test("survey title is displayed", async ({ page }) => {
+test("order form title is displayed", async ({ page }) => {
   await page.goto("/");
-  await expect(page.locator("h3.sd-title")).toContainText("Product Feedback Survey");
+  await expect(page.locator("h5.sd-title")).toContainText("SELECT A PRODUCT");
 });
 
-test("survey can be completed", async ({ page }) => {
+test("order form can proceed to next page", async ({ page }) => {
   await page.goto("/");
-  // Fill first matrix question
-  const firstRadio = page.locator(".sd-matrix .sd-matrix__cell input[type='radio']").first();
-  await firstRadio.check({ force: true });
-  // Click Complete
-  const completeBtn = page.locator("input[value='Complete']");
-  await completeBtn.click();
-  // Verify completion message
-  await expect(page.locator(".sd-completedpage")).toBeVisible();
+  const proceedBtn = page.locator("input[value='PROCEED']");
+  await proceedBtn.click();
+  await expect(page.locator("h4.sd-title")).toContainText("CUSTOMER DETAILS");
 });
