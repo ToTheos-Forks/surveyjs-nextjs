@@ -1,5 +1,5 @@
 export const themeJson = {
-  "backgroundImage": "https://api.surveyjs.io/private/Surveys/files?name=6b50f74d-a71d-42b8-a14d-33d0c0c60bf9",
+  "backgroundImage": "/images/6b50f74d-a71d-42b8-a14d-33d0c0c60bf9.png",
   "backgroundImageFit": "cover",
   "backgroundImageAttachment": "fixed",
   "backgroundOpacity": 1,

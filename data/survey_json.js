@@ -1,5 +1,5 @@
 export const json = {
-  "logo": "https://api.surveyjs.io/private/Surveys/files?name=09c9faa7-52b9-48d7-a155-e01f1dad7e2f",
+  "logo": "/images/09c9faa7-52b9-48d7-a155-e01f1dad7e2f.png",
   "logoWidth": "auto",
   "logoHeight": "64",
   "completedHtml": "<div style=\"max-width:640px;text-align:center;margin:0px auto 16px auto;\">\n\n<div style=\"background-color:#6239B0;padding:40px 64px 48px 64px;\">\n<h4 style=\"color:#fff;\">Order received.</h4>\n<br>\n<p style=\"color:#fff;\">Your purchase is on its way. We've sent a confirmation email with order details to your inbox. If you have any inquiries or require further assistance, our customer support team is here to help. \n<br><br>\nThanks for choosing us.</p>\n</div>\n\n</div>",
@@ -15,9 +15,9 @@ export const json = {
           "titleLocation": "top",
           "defaultValue": [
             {
-              "t-shirt-colors": "https://api.surveyjs.io/private/Surveys/files?name=facda824-2734-478c-90ac-db94ef35c28a",
-              "jacket-colors": "https://api.surveyjs.io/private/Surveys/files?name=3a492458-6aab-418a-84e5-bb62f83166b1",
-              "sneakers-colors": "https://api.surveyjs.io/private/Surveys/files?name=d514d65e-5f74-40a6-abfd-43cc7fa76fda",
+              "t-shirt-colors": "/images/facda824-2734-478c-90ac-db94ef35c28a.png",
+              "jacket-colors": "/images/3a492458-6aab-418a-84e5-bb62f83166b1.png",
+              "sneakers-colors": "/images/d514d65e-5f74-40a6-abfd-43cc7fa76fda.png",
               "product-type": "T-Shirt",
               "qty": "1",
               "clothing-material": "Recycled Polyester",
@@ -96,14 +96,14 @@ export const json = {
               "minWidth": "256px",
               "startWithNewLine": false,
               "titleLocation": "hidden",
-              "defaultValue": "https://api.surveyjs.io/private/Surveys/files?name=facda824-2734-478c-90ac-db94ef35c28a",
+              "defaultValue": "/images/facda824-2734-478c-90ac-db94ef35c28a.png",
               "choices": [
-                { "value": "https://api.surveyjs.io/private/Surveys/files?name=e51dcbdf-2f8b-4770-828b-610583587e3f", "imageLink": "https://api.surveyjs.io/private/Surveys/files?name=a9c2e950-4066-4263-bf02-f68f5ba31e62" },
-                { "value": "https://api.surveyjs.io/private/Surveys/files?name=4446e7d2-9a9b-45af-baae-bc2773331ae0", "imageLink": "https://api.surveyjs.io/private/Surveys/files?name=cc6a36e0-e332-4c46-8637-1e15f1eef229" },
-                { "value": "https://api.surveyjs.io/private/Surveys/files?name=facda824-2734-478c-90ac-db94ef35c28a", "imageLink": "https://api.surveyjs.io/private/Surveys/files?name=b44a0a43-7f35-42eb-818e-269881047632" },
-                { "value": "https://api.surveyjs.io/private/Surveys/files?name=9995584c-2cd0-4629-bae8-83deb90de0f8", "imageLink": "https://api.surveyjs.io/private/Surveys/files?name=bf448beb-e73b-4350-a008-d9bc57e9795b" },
-                { "value": "https://api.surveyjs.io/private/Surveys/files?name=d8da6e40-a7e3-423a-b32b-fa18dc9222d4", "imageLink": "https://api.surveyjs.io/private/Surveys/files?name=a3bc912e-7925-45c7-bf27-4757743e0a60" },
-                { "value": "https://api.surveyjs.io/private/Surveys/files?name=60840717-c76b-4eb9-b569-7239daa93616", "imageLink": "https://api.surveyjs.io/private/Surveys/files?name=26138806-03ee-4509-a044-fd876ffd8b6c" }
+                { "value": "/images/e51dcbdf-2f8b-4770-828b-610583587e3f.png", "imageLink": "/images/a9c2e950-4066-4263-bf02-f68f5ba31e62.png" },
+                { "value": "/images/4446e7d2-9a9b-45af-baae-bc2773331ae0.png", "imageLink": "/images/cc6a36e0-e332-4c46-8637-1e15f1eef229.png" },
+                { "value": "/images/facda824-2734-478c-90ac-db94ef35c28a.png", "imageLink": "/images/b44a0a43-7f35-42eb-818e-269881047632.png" },
+                { "value": "/images/9995584c-2cd0-4629-bae8-83deb90de0f8.png", "imageLink": "/images/bf448beb-e73b-4350-a008-d9bc57e9795b.png" },
+                { "value": "/images/d8da6e40-a7e3-423a-b32b-fa18dc9222d4.png", "imageLink": "/images/a3bc912e-7925-45c7-bf27-4757743e0a60.png" },
+                { "value": "/images/60840717-c76b-4eb9-b569-7239daa93616.png", "imageLink": "/images/26138806-03ee-4509-a044-fd876ffd8b6c.png" }
               ],
               "imageHeight": 64,
               "imageWidth": 64,
@@ -133,14 +133,14 @@ export const json = {
               "minWidth": "256px",
               "startWithNewLine": false,
               "titleLocation": "hidden",
-              "defaultValue": "https://api.surveyjs.io/private/Surveys/files?name=3a492458-6aab-418a-84e5-bb62f83166b1",
+              "defaultValue": "/images/3a492458-6aab-418a-84e5-bb62f83166b1.png",
               "choices": [
-                { "value": "https://api.surveyjs.io/private/Surveys/files?name=1a50faa1-a207-4e76-af3d-756fa4e73d62", "imageLink": "https://api.surveyjs.io/private/Surveys/files?name=a9c2e950-4066-4263-bf02-f68f5ba31e62" },
-                { "value": "https://api.surveyjs.io/private/Surveys/files?name=3a492458-6aab-418a-84e5-bb62f83166b1", "imageLink": "https://api.surveyjs.io/private/Surveys/files?name=cc6a36e0-e332-4c46-8637-1e15f1eef229" },
-                { "value": "https://api.surveyjs.io/private/Surveys/files?name=947a25ac-12a8-43c1-9c3a-9fb4d8e3e73a", "imageLink": "https://api.surveyjs.io/private/Surveys/files?name=b44a0a43-7f35-42eb-818e-269881047632" },
-                { "value": "https://api.surveyjs.io/private/Surveys/files?name=c9330d4c-fab5-41b7-8792-f227a1be6b95", "imageLink": "https://api.surveyjs.io/private/Surveys/files?name=bf448beb-e73b-4350-a008-d9bc57e9795b" },
-                { "value": "https://api.surveyjs.io/private/Surveys/files?name=79cffa29-f657-4998-ad44-6b823a81119c", "imageLink": "https://api.surveyjs.io/private/Surveys/files?name=a3bc912e-7925-45c7-bf27-4757743e0a60" },
-                { "value": "https://api.surveyjs.io/private/Surveys/files?name=629e4285-80ff-43dc-a5b2-de277b518024", "imageLink": "https://api.surveyjs.io/private/Surveys/files?name=26138806-03ee-4509-a044-fd876ffd8b6c" }
+                { "value": "/images/1a50faa1-a207-4e76-af3d-756fa4e73d62.png", "imageLink": "/images/a9c2e950-4066-4263-bf02-f68f5ba31e62.png" },
+                { "value": "/images/3a492458-6aab-418a-84e5-bb62f83166b1.png", "imageLink": "/images/cc6a36e0-e332-4c46-8637-1e15f1eef229.png" },
+                { "value": "/images/947a25ac-12a8-43c1-9c3a-9fb4d8e3e73a.png", "imageLink": "/images/b44a0a43-7f35-42eb-818e-269881047632.png" },
+                { "value": "/images/c9330d4c-fab5-41b7-8792-f227a1be6b95.png", "imageLink": "/images/bf448beb-e73b-4350-a008-d9bc57e9795b.png" },
+                { "value": "/images/79cffa29-f657-4998-ad44-6b823a81119c.png", "imageLink": "/images/a3bc912e-7925-45c7-bf27-4757743e0a60.png" },
+                { "value": "/images/629e4285-80ff-43dc-a5b2-de277b518024.png", "imageLink": "/images/26138806-03ee-4509-a044-fd876ffd8b6c.png" }
               ],
               "imageHeight": 64,
               "imageWidth": 64,
@@ -170,14 +170,14 @@ export const json = {
               "minWidth": "256px",
               "startWithNewLine": false,
               "titleLocation": "hidden",
-              "defaultValue": "https://api.surveyjs.io/private/Surveys/files?name=d514d65e-5f74-40a6-abfd-43cc7fa76fda",
+              "defaultValue": "/images/d514d65e-5f74-40a6-abfd-43cc7fa76fda.png",
               "choices": [
-                { "value": "https://api.surveyjs.io/private/Surveys/files?name=d514d65e-5f74-40a6-abfd-43cc7fa76fda", "imageLink": "https://api.surveyjs.io/private/Surveys/files?name=a9c2e950-4066-4263-bf02-f68f5ba31e62" },
-                { "value": "https://api.surveyjs.io/private/Surveys/files?name=b8628572-6b64-45a6-93fd-590a6f0f851e", "imageLink": "https://api.surveyjs.io/private/Surveys/files?name=cc6a36e0-e332-4c46-8637-1e15f1eef229" },
-                { "value": "https://api.surveyjs.io/private/Surveys/files?name=a71f1e3d-cc5d-4dea-b760-e2a9970ee4f8", "imageLink": "https://api.surveyjs.io/private/Surveys/files?name=b44a0a43-7f35-42eb-818e-269881047632" },
-                { "value": "https://api.surveyjs.io/private/Surveys/files?name=b8b48d79-2065-4afe-bbbd-22ebea6b7505", "imageLink": "https://api.surveyjs.io/private/Surveys/files?name=bf448beb-e73b-4350-a008-d9bc57e9795b" },
-                { "value": "https://api.surveyjs.io/private/Surveys/files?name=336f1fc4-b9ce-4ba8-a04c-90abe38aeb78", "imageLink": "https://api.surveyjs.io/private/Surveys/files?name=a3bc912e-7925-45c7-bf27-4757743e0a60" },
-                { "value": "https://api.surveyjs.io/private/Surveys/files?name=8a53acab-d64a-4afa-912e-dcc277d8f18b", "imageLink": "https://api.surveyjs.io/private/Surveys/files?name=26138806-03ee-4509-a044-fd876ffd8b6c" }
+                { "value": "/images/d514d65e-5f74-40a6-abfd-43cc7fa76fda.png", "imageLink": "/images/a9c2e950-4066-4263-bf02-f68f5ba31e62.png" },
+                { "value": "/images/b8628572-6b64-45a6-93fd-590a6f0f851e.png", "imageLink": "/images/cc6a36e0-e332-4c46-8637-1e15f1eef229.png" },
+                { "value": "/images/a71f1e3d-cc5d-4dea-b760-e2a9970ee4f8.png", "imageLink": "/images/b44a0a43-7f35-42eb-818e-269881047632.png" },
+                { "value": "/images/b8b48d79-2065-4afe-bbbd-22ebea6b7505.png", "imageLink": "/images/bf448beb-e73b-4350-a008-d9bc57e9795b.png" },
+                { "value": "/images/336f1fc4-b9ce-4ba8-a04c-90abe38aeb78.png", "imageLink": "/images/a3bc912e-7925-45c7-bf27-4757743e0a60.png" },
+                { "value": "/images/8a53acab-d64a-4afa-912e-dcc277d8f18b.png", "imageLink": "/images/26138806-03ee-4509-a044-fd876ffd8b6c.png" }
               ],
               "imageHeight": 64,
               "imageWidth": 64,
